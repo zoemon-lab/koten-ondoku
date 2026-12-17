@@ -1,0 +1,27 @@
+{
+  "name": "コテンオンドク｜古文・漢文の音読",
+  "short_name": "コテンオンドク",
+  "description": "古文は本文に読みがなをつけ、歴史的仮名づかいを現代仮名づかいの読みに直して表示（変わったところに色）。漢文は返り点・送りがなを書くと、訓読文（縦書き）と書き下し文を自動でつくり、読む順番もわかります。句ごとに光らせて読み上げ、追い読み（読ん",
+  "id": "/koten-ondoku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c2d12",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
